@@ -1,0 +1,14 @@
+langchain==0.3.3
+langchain-community==0.3.2
+tiktoken==0.7.0
+sentence-transformers==3.0.1
+faiss-cpu==1.8.0.post1
+
+# loaders
+pypdf==4.2.0
+python-docx==1.1.2
+unstructured==0.14.10
+markdown==3.6
+
+# optional for PPTX text extraction
+python-pptx==0.6.23

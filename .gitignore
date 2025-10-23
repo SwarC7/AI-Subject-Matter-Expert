@@ -1,0 +1,22 @@
+# data & artifacts (keep code small)
+data/**
+!data/.keep            # optional empty file so folder exists
+
+rag_pipeline/artifacts/**
+!.gitkeep
+
+# local env / caches
+.env
+.venv
+*.pyc
+__pycache__/
+*.ipynb_checkpoints
+
+# large binaries
+*.pdf
+*.pptx
+*.docx
+*.zip
+*.tar.gz
+*.faiss
+*.bin
