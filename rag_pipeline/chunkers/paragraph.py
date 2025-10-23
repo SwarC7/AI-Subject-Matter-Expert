@@ -1,6 +1,6 @@
 from typing import List
-from langchain.schema import Document
-from langchain.text_splitter import CharacterTextSplitter
+from langchain_core.documents import Document
+from langchain_text_splitters import CharacterTextSplitter
 
 def paragraph_chunks(docs: List[Document], chunk_size: int, chunk_overlap: int) -> List[Document]:
     # paragraph-aware via double-newline

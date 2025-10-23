@@ -3,7 +3,7 @@ from __future__ import annotations
 import json, re
 from pathlib import Path
 from typing import List, Dict, Any
-from langchain.docstore.document import Document
+from langchain_core.documents import Document
 from langchain_community.document_loaders import PyPDFLoader, Docx2txtLoader, UnstructuredMarkdownLoader, TextLoader
 
 def _read_sidecar_meta(path: Path) -> Dict[str, Any]:

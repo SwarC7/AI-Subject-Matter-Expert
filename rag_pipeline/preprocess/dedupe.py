@@ -67,8 +67,8 @@ def hamming64(a: int, b: int) -> int:
 
 def dedupe_documents(
     docs: Iterable[Document],
-    min_chars: int = 400,
-    hamming_thresh: int = 8,
+    min_chars: int = 1000,
+    hamming_thresh: int = 0,
     short_len: int = 300,
     short_jaccard_thresh: float = 0.82,
 ) -> Tuple[List[Document], Dict[str, int]]:
