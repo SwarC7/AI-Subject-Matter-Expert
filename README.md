@@ -2,9 +2,9 @@
 - Pratyush Jena
 - Swaroop C
 
-# Medical RAG Pipeline (Anatomy & Physiology) - Mid-Submission
+# Medical RAG Pipeline (Basics of Human Anatomy) - Mid-Submission
 
-A production-ready Retrieval-Augmented Generation (RAG) pipeline for undergraduate-level human Anatomy & Physiology content, based on OpenStax A&P 2e materials.
+A Retrieval-Augmented Generation (RAG) ready pipeline for undergraduate-level human Anatomy & Physiology content, based on OpenStax A&P 2e materials.
 
 ## Key Features
 
